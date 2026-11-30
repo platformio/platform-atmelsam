@@ -59,13 +59,13 @@
       "type": "framework",
       "optional": true,
       "owner": "platformio",
-      "version": "~1.10716.0"
+      "version": "~1.10718.0"
     },
     "framework-arduino-samd-seeed": {
       "type": "framework",
       "optional": true,
       "owner": "platformio",
-      "version": "~1.8.5"
+      "version": "~1.8.6"
     },
     "framework-arduino-samd-moteino": {
       "type": "framework",
